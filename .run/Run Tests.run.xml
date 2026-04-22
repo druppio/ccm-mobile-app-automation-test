@@ -1,0 +1,16 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="Run Tests" type="CucumberJavaRunConfigurationType" factoryName="Cucumber java">
+    <option name="CUCUMBER_CORE_VERSION" value="7" />
+    <option name="FILE_PATH" value="$PROJECT_DIR$/src/test/resources/features" />
+    <option name="GLUE" value="com.ccm.automation.steps" />
+    <option name="MAIN_CLASS_NAME" value="io.cucumber.core.cli.Main" />
+    <module name="ccm-mobile-app-automation-test" />
+    <option name="PROGRAM_PARAMETERS" value="--tags @android --plugin pretty --plugin html:target/cucumber-reports/cucumber.html --plugin json:target/cucumber-reports/cucumber.json" />
+    <shortenClasspath name="NONE" />
+    <option name="VM_PARAMETERS" value="-Dplatform=android -Dapps.dir=$PROJECT_DIR$/apps -Dappium.url=http://127.0.0.1:4723" />
+    <method v="2">
+      <option name="Make" enabled="true" />
+      <option name="Maven.BeforeRunTask" enabled="true" file="$PROJECT_DIR$/pom.xml" goal="test-compile" />
+    </method>
+  </configuration>
+</component>
